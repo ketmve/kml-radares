@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Equipos fijos de fiscalización</name>
+    <Folder>
+      <name>Equipos de fiscalización fijos</name>
+      <Placemark><name>Rambla República del Perú y Basilio Pereyra de la Luz</name><description>Máx. 60 km/h</description><Point><coordinates>-56.140442,-34.909668,0</coordinates></Point></Placemark>
+      <Placemark><name><![CDATA[Rambla Wilson & Avenida Doctor Juan A. Cachón]]></name><description>Máx. 60 km/h</description><Point><coordinates>-56.169008,-34.917674,0</coordinates></Point></Placemark>
+      <Placemark><name>Rambla Rep. de México y Costa Rica</name><description>Máx. 60 km/h</description><Point><coordinates>-56.054413,-34.890908,0</coordinates></Point></Placemark>
+      <Placemark><name>Rambla M. Gandhi y Solano García</name><description>Máx. 60 km/h</description><Point><coordinates>-56.154894,-34.924922,0</coordinates></Point></Placemark>
+      <Placemark><name><![CDATA[Rambla O'Higgins y 18 de Diciembre]]></name><description>Máx. 60 km/h</description><Point><coordinates>-56.104404,-34.896148,0</coordinates></Point></Placemark>
+      <Placemark><name><![CDATA[Rambla O'Higgins y Motivos de Proteo]]></name><description>Máx. 60 km/h</description><Point><coordinates>-56.085125,-34.895101,0</coordinates></Point></Placemark>
+      <Placemark><name>Av Italia y Caldas</name><description>Máx. 60 km/h</description><Point><coordinates>-56.114457,-34.887159,0</coordinates></Point></Placemark>
+      <Placemark><name>Av. Italia y Mataojo</name><description>Máx. 60 km/h</description><Point><coordinates>-56.121302,-34.88704,0</coordinates></Point></Placemark>
+      <Placemark><name><![CDATA[Av. 8 de Octubre & Larravide]]></name><description>Máx. 45 km/h</description><Point><coordinates>-56.138865,-34.874085,0</coordinates></Point></Placemark>
+      <Placemark><name>Bvar. José Batlle y Ordóñez y Avda. 8 de Octubre</name><Point><coordinates>-56.147888,-34.879295,0</coordinates></Point></Placemark>
+      <Placemark><name>Av. Rivera y Avda. Luis P. Ponce</name><description>Máx. 45 km/h</description><Point><coordinates>-56.161412,-34.902866,0</coordinates></Point></Placemark>
+      <Placemark><name>Av. Rivera y E. Arrascaeta</name><description>Máx. 45 km/h</description><Point><coordinates>-56.120437,-34.89527,0</coordinates></Point></Placemark>
+      <Placemark><name>Bvar. Artigas y Campisteguy</name><description>Máx. 60 km/h</description><Point><coordinates>-56.168928,-34.869828,0</coordinates></Point></Placemark>
+      <Placemark><name>Bv. Artigas y Pedernal</name><description>Máx. 60 km/h</description><Point><coordinates>-56.167055,-34.874859,0</coordinates></Point></Placemark>
+      <Placemark><name>Bvar. Artigas y 21 de Setiembre</name><Point><coordinates>-56.162957,-34.912971,0</coordinates></Point></Placemark>
+      <Placemark><name>Av. Gral. Flores y Salustio</name><description>Máx. 60 km/h</description><Point><coordinates>-56.152339,-34.842447,0</coordinates></Point></Placemark>
+      <Placemark><name>Ferrer Serra y Juan Paullier</name><description>Máx. 45 km/h</description><Point><coordinates>-56.169984,-34.895066,0</coordinates></Point></Placemark>
+      <Placemark><name>Av. Millán y Cisplatina</name><description>Máx. 45 km/h</description><Point><coordinates>-56.192365,-34.866435,0</coordinates></Point></Placemark>
+      <Placemark><name><![CDATA[Matto Grosso & Av Gral Eugenio Garzón]]></name><description>Máx. 60 km/h</description><Point><coordinates>-56.221247,-34.809909,0</coordinates></Point></Placemark>
+      <Placemark><name><![CDATA[Av. Carlos María Ramírez & Camambú]]></name><description>Máx. 45 km/h</description><Point><coordinates>-56.240337,-34.869579,0</coordinates></Point></Placemark>
+      <Placemark><name><![CDATA[Av. Cesar Mayo Gutierrez & Cno. Carmelo Colman]]></name><description>Máx. 60 km/h</description><Point><coordinates>-56.224505,-34.797475,0</coordinates></Point></Placemark>
+      <Placemark><name><![CDATA[Santa Lucía & Joaquin Pose]]></name><description>Máx. 45 km/h</description><Point><coordinates>-56.237176,-34.845372,0</coordinates></Point></Placemark>
+      <Placemark><name>Av. Uruguay y Vázquez</name><description>Máx. 45 km/h</description><Point><coordinates>-56.18477,-34.902364,0</coordinates></Point></Placemark>
+      <Placemark><name>Bv. Batlle y Ordóñez y Mateo Cabral</name><description>Máx. 60 km/h</description><Point><coordinates>-56.138957,-34.88576,0</coordinates></Point></Placemark>
+      <Placemark><name>Bv. Batlle y Ordóñez y Ibirocahy</name><description>Máx. 60 km/h</description><Point><coordinates>-56.183644,-34.85175,0</coordinates></Point></Placemark>
+      <Placemark><name>Av Gral Rondeau y Venezuela</name><description>Máx. 45 km/h</description><Point><coordinates>-56.19273,-34.893242,0</coordinates></Point></Placemark>
+      <Placemark><name>Av. Agraciada y Valentín Gómez</name><description>Máx. 45 km/h</description><Point><coordinates>-56.210008,-34.864362,0</coordinates></Point></Placemark>
+      <Placemark><name>Bv. General Artigas y Av. Millán</name><description>Máx. 60 km/h</description><Point><coordinates>-56.190214,-34.871445,0</coordinates></Point></Placemark>
+      <Placemark><name>Cno. Maldonado y Turín</name><description>Máx. 45 km/h</description><Point><coordinates>-56.11795,-34.83774,0</coordinates></Point></Placemark>
+      <Placemark><name>Av. Dr. Luis Alberto de Herrera y Cádiz</name><description>Máx. 45 km/h</description><Point><coordinates>-56.158451,-34.874866,0</coordinates></Point></Placemark>
+      <Placemark><name>Gral. Urquiza y Comandante Braga</name><description>Máx. 45 km/h</description><Point><coordinates>-56.159082,-34.886468,0</coordinates></Point></Placemark>
+      <Placemark><name>Av. Cibils y Mirunga</name><description>Máx. 45km/h</description><Point><coordinates>-56.272774,-34.845665,0</coordinates></Point></Placemark>
+      <Placemark><name>Avenida José Belloni y Camino Pettirossi</name><description>Máx. 45km/h</description><Point><coordinates>-56.136607,-34.80271,0</coordinates></Point></Placemark>
+      <Placemark><name>Av. Cibils y Verdún</name><description>Máx. 45 km/h</description><Point><coordinates>-56.268168,-34.866517,0</coordinates></Point></Placemark>
+      <Placemark><name>Avenida General San Martín y Pablo Scremini</name><description>Máx. 45 km/h</description><Point><coordinates>-56.167992,-34.832256,0</coordinates></Point></Placemark>
+      <Placemark><name>José Llupes y Vitoria</name><description>Máx. 45 km/h</description><Point><coordinates>-56.228234,-34.8514,0</coordinates></Point></Placemark>
+      <Placemark><name>Av. Italia y Sepee</name><description>Máx. 75 km/h</description><Point><coordinates>-56.09274,-34.88429,0</coordinates></Point></Placemark>
+      <Placemark><name>Veracierto e Ingeniero Agron José A. Otamendi</name><description>Máx. 45 km/h</description><Point><coordinates>-56.121983,-34.864274,0</coordinates></Point></Placemark>
+      <Placemark><name>Carmelo y Avenida Burgues</name><description>Máx. 45 km/h</description><Point><coordinates>-56.186766,-34.864376,0</coordinates></Point></Placemark>
+      <Placemark><name>Bv. Artigas y Canelones</name><description>Máx. 45 km/h</description><Point><coordinates>-56.163629,-34.906831,0</coordinates></Point></Placemark>
+      <Placemark><name>Rambla y Rio Negro</name><description>(velocidad máxima 60Km/h para todos los carriles con excepción del carril contiguo a ciclovía en sentido al este que es de 45Km/h)</description><Point><coordinates>-56.1929019,-34.9126616,0</coordinates></Point></Placemark>
+      <Placemark><name>Rambla República de México y José Cúneo Perinetti</name><Point><coordinates>-56.0644376,-34.8988417,0</coordinates></Point></Placemark>
+      <Placemark><name>Juan Jacobo Rousseau y María Stagnero de Munar</name><Point><coordinates>-56.1462801,-34.8760647,0</coordinates></Point></Placemark>
+      <Placemark><name>Nueva Palmira y Democracia</name><Point><coordinates>-56.1769511,-34.8888848,0</coordinates></Point></Placemark>
+      <Placemark><name>Jujuy y Entre Ríos</name><Point><coordinates>-56.1962712,-34.8823603,0</coordinates></Point></Placemark>
+      <Placemark><name><![CDATA[Uruguayana & Enrique Turini]]></name><Point><coordinates>-56.2104364,-34.8685746,0</coordinates></Point></Placemark>
+      <Placemark><name><![CDATA[Avenida Luis Alberto de Herrera & Ayacucho]]></name><Point><coordinates>-56.1443156,-34.8940165,0</coordinates></Point></Placemark>
+      <Placemark><name><![CDATA[Avenida Millán & Avenida General Eugenio Garzón]]></name><Point><coordinates>-56.2214774,-34.8346297,0</coordinates></Point></Placemark>
+      <Placemark><name><![CDATA[Caramurú & Hernani]]></name><Point><coordinates>-56.0857654,-34.8926745,0</coordinates></Point></Placemark>
+      <Placemark><name>Av. Joaquín Suárez y Av. Juan Carlos Blanco</name><Point><coordinates>-56.1961498,-34.8637262,0</coordinates></Point></Placemark>
+    </Folder>
+    <Folder>
+      <name>Puntos eliminados</name>
+      <Placemark><name>Av. Italia y Lido</name><Point><coordinates>-56.0451809,-34.8762314,0</coordinates></Point></Placemark>
+      <Placemark><name>Av. 18 de Julio y Yaguarón</name><Point><coordinates>-56.187984,-34.9056511,0</coordinates></Point></Placemark>
+      <Placemark><name>Camino Carrasco y Lugo</name><Point><coordinates>-56.1047937,-34.8709685,0</coordinates></Point></Placemark>
+    </Folder>
+  </Document>
+</kml>
