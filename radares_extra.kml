@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Radares</name>
+    <Placemark><name>Av. Italia (Cámara Velocidad 1)</name><description>Velocidad Máx. 60 km/h</description><Point><coordinates>-56.1214885,-34.8871919,0</coordinates></Point></Placemark>
+    <Placemark><name>Av. Italia (Cámara Velocidad 2)</name><description>Velocidad Máx. 60 km/h</description><Point><coordinates>-56.1143564,-34.8871695,0</coordinates></Point></Placemark>
+  </Document>
+</kml>
